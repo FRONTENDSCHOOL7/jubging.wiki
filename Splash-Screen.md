@@ -1,9 +1,20 @@
 # 페이지 세부 설명
 
-## Splash Screen
+## 1. Splash Screen
+
+스플라시 스크린이다용
 
 ---
 
-## Sign Up
+## 2. Sign Up
 
-## 
+회원가입 화면이다용
+
+---
+
+## 3. login
+
+로그인 화면이다용
+
+---
+
