@@ -2,26 +2,26 @@
 
 ## 1. 여긴 뭐지
 
-1. Splash Screen
+1. ✨ Splash Screen
 
-2. Start Screen
+2. ✨ Start Screen
 
-3. Sign Up
+3. ✨ Sign Up
 
-4. Login
+4. ✨ Login
+
+
+---
+
+## 2. Feed
+
 
 
 ---
 
-## 2. Sign Up
+## 3. Write
 
-회원가입 화면이다용
 
----
-
-## 3. login
-
-로그인 화면이다용
 
 ---
 
