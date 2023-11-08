@@ -1,8 +1,15 @@
 # 페이지 세부 설명
 
-## 1. Splash Screen
+## 1. 여긴 뭐지
 
-스플라시 스크린이다용
+1. Splash Screen
+
+2. Start Screen
+
+3. Sign Up
+
+4. Login
+
 
 ---
 
